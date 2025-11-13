@@ -108,6 +108,44 @@ def get_list():
     return specialities
 
 
+GET_PDFS_DATA_PATH = Path("data/pdfs")
+
+
+def get_pdfs(specialities: List[Speciality]):
+    GET_PDFS_DATA_PATH.mkdir(parents=True, exist_ok=True)
+
+    total_sources = sum(len(spec["sources"]) for spec in specialities)
+    downloaded = 0
+    skipped = 0
+
+    print(f"Starting download of {total_sources} PDFs...")
+
+    for speciality in specialities:
+        for source in speciality["sources"]:
+            slug = source["slug"]
+            pdf_path = GET_PDFS_DATA_PATH / f"{slug}.pdf"
+
+            if pdf_path.exists():
+                skipped += 1
+                print(f"  ⏭️  Skipping {slug} (already exists)")
+                continue
+
+            print(f"  ⬇️  Downloading {slug}...")
+            response = requests.get(source["pdf_url"], timeout=30)
+
+            with open(pdf_path, "wb") as file:
+                file.write(response.content)
+
+            downloaded += 1
+            print(f"  ✅ Downloaded {slug}")
+
+    print("\nDownload complete!")
+    print(f"  Downloaded: {downloaded}")
+    print(f"  Skipped: {skipped}")
+
+    return {"downloaded": downloaded, "skipped": skipped}
+
+
 def download_data():
     specialities = get_list()
     speciality_count = len(specialities)
@@ -115,4 +153,5 @@ def download_data():
     print(
         f"Found {speciality_count} specialities, for a total of {source_count} sources."
     )
+    get_pdfs(specialities)
     return specialities
