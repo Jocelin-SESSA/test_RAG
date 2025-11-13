@@ -2,10 +2,10 @@ import requests
 from bs4 import BeautifulSoup
 from urllib.parse import urljoin
 import json
-from pathlib import Path
 import re
 import unicodedata
-from ..types import Speciality, Source
+from ..utils.types import Speciality, Source
+from ..utils.paths import GET_LIST_DATA_PATH, GET_PDFS_DATA_PATH
 
 SOURCE_URL = "https://www.hug.ch/medecine-premier-recours/strategies-par-systemes"
 BASE_URL = "https://www.hug.ch"
@@ -26,13 +26,9 @@ def slugify(text: str):
     ).strip("-")
 
 
-GET_LIST_DATA_PATH = Path("data/list.json")
-
-
 def get_list():
-    file_path = Path(GET_LIST_DATA_PATH)
-    if file_path.exists():
-        with file_path.open("r", encoding="utf-8") as file:
+    if GET_LIST_DATA_PATH.exists():
+        with GET_LIST_DATA_PATH.open("r", encoding="utf-8") as file:
             print("Loading speciality list from cache...")
             data: list[Speciality] = json.load(file)
             return data
@@ -95,9 +91,6 @@ def get_list():
         json.dump(specialities, file, ensure_ascii=False, indent=2)
 
     return specialities
-
-
-GET_PDFS_DATA_PATH = Path("data/pdfs")
 
 
 def get_pdfs(specialities: list[Speciality]):
