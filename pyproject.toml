@@ -6,7 +6,9 @@ dependencies = ["beautifulsoup4>=4.14.2", "requests>=2.32.5"]
 
 [project.scripts]
 ailesson = "ailesson:main"
+# Preparing data scripts
 prepare_data = "ailesson.prepare_data:main"
+download_data = "ailesson.prepare_data.download_data:download_data"
 
 [build-system]
 requires = ["uv_build>=0.9.7,<0.10.0"]

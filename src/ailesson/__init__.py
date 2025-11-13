@@ -1,2 +1,2 @@
 def main():
-    print("Hello from ailesson!")
+    print("Here will be the main application.")
