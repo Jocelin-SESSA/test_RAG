@@ -1,0 +1,376 @@
+[
+  {
+    "name": "Cardio-vasculaire",
+    "sources": [
+      {
+        "name": "Insuffisance cardiaque chronique",
+        "pdf_url": "https://www.hug.ch/sites/interhug/files/2022-12/strategies_insuffisance_cardiaque.pdf",
+        "slug": "cardio-vasculaire_insuffisance-cardiaque-chronique"
+      },
+      {
+        "name": "Dyslipidémie",
+        "pdf_url": "https://www.hug.ch/sites/interhug/files/2022-10/strategie_dyslipidemie_06.10.2022.pdf",
+        "slug": "cardio-vasculaire_dyslipidemie"
+      },
+      {
+        "name": "Hypertension artérielle (Nouvelle)",
+        "pdf_url": "https://www.hug.ch/sites/interhug/files/2025-09/strategie_hypertension_2025_2.pdf",
+        "slug": "cardio-vasculaire_hypertension-arterielle-nouvelle"
+      },
+      {
+        "name": "Guide : interprétation MAPA",
+        "pdf_url": "https://www.hug.ch/sites/interhug/files/2022-09/guide_interpretation_mapa.pdf",
+        "slug": "cardio-vasculaire_guide-interpretation-mapa"
+      },
+      {
+        "name": "Thrombose veineuse profonde",
+        "pdf_url": "https://www.hug.ch/sites/interhug/files/2023-09/strategie_tvp_2023_avec_lien.pdf",
+        "slug": "cardio-vasculaire_thrombose-veineuse-profonde"
+      },
+      {
+        "name": "Fibrillation auriculaire",
+        "pdf_url": "https://www.hug.ch/sites/interhug/files/2023-09/strategie_fibrillation_auriculaire_2023_avec_lien.pdf",
+        "slug": "cardio-vasculaire_fibrillation-auriculaire"
+      },
+      {
+        "name": "Anticoagulants oraux directs",
+        "pdf_url": "https://www.hug.ch/sites/interhug/files/2022-09/anticoagulants_oraux_directs_2019.pdf",
+        "slug": "cardio-vasculaire_anticoagulants-oraux-directs"
+      },
+      {
+        "name": "Syncope",
+        "pdf_url": "https://www.hug.ch/sites/interhug/files/2024-10/strategie_syncope.pdf",
+        "slug": "cardio-vasculaire_syncope"
+      }
+    ]
+  },
+  {
+    "name": "ORL/Pneumologique",
+    "sources": [
+      {
+        "name": "BPCO",
+        "pdf_url": "https://www.hug.ch/sites/interhug/files/2022-10/strategies_bpco_06.10.2022.pdf",
+        "slug": "orlpneumologique_bpco"
+      },
+      {
+        "name": "Toux chronique (Nouvelle)",
+        "pdf_url": "https://www.hug.ch/sites/interhug/files/2025-09/strategie_toux_chronique_2025_1.pdf",
+        "slug": "orlpneumologique_toux-chronique-nouvelle"
+      },
+      {
+        "name": "Asthme",
+        "pdf_url": "https://www.hug.ch/sites/interhug/files/2022-10/strategies_asthme_06.10.2022.pdf",
+        "slug": "orlpneumologique_asthme"
+      },
+      {
+        "name": "Infection des voies respiratoires supérieures chez l'adulte",
+        "pdf_url": "https://www.hug.ch/sites/interhug/files/2022-09/strategie-ivrs-2021_jezc-finalisee.pdf",
+        "slug": "orlpneumologique_infection-des-voies-respiratoires-superieures-chez-ladulte"
+      },
+      {
+        "name": "Pneumonie",
+        "pdf_url": "https://www.hug.ch/sites/interhug/files/2024-10/strategie_pneumonie_doi.pdf",
+        "slug": "orlpneumologique_pneumonie"
+      },
+      {
+        "name": "Otite externe aiguë",
+        "pdf_url": "https://www.hug.ch/sites/interhug/files/2022-09/otite_exerne_aigue_14.07.2022.pdf",
+        "slug": "orlpneumologique_otite-externe-aigue"
+      },
+      {
+        "name": "Aperçu des traitements par inhalation",
+        "pdf_url": "https://www.hug.ch/sites/interhug/files/2022-09/strategie_asthme_ttt_inhalation.pdf",
+        "slug": "orlpneumologique_apercu-des-traitements-par-inhalation"
+      }
+    ]
+  },
+  {
+    "name": "Gastro-intestinal",
+    "sources": [
+      {
+        "name": "Dyspepsie",
+        "pdf_url": "https://www.hug.ch/sites/interhug/files/2022-10/strategie_dyspepsie_06.10.2022.pdf",
+        "slug": "gastro-intestinal_dyspepsie"
+      },
+      {
+        "name": "Diarrhées aiguës",
+        "pdf_url": "https://www.hug.ch/sites/interhug/files/2023-10/strategie_diarrhees_2023.pdf",
+        "slug": "gastro-intestinal_diarrhees-aigues"
+      },
+      {
+        "name": "Douleur abdominale chronique",
+        "pdf_url": "https://www.hug.ch/sites/interhug/files/2023-09/strategie_douleur_abdominale_chronique_2023_avec_lien.pdf",
+        "slug": "gastro-intestinal_douleur-abdominale-chronique"
+      },
+      {
+        "name": "Elévation des transaminases",
+        "pdf_url": "https://www.hug.ch/sites/interhug/files/2024-10/strategie_tests_hepatiques_figures_ajoutees_doi.pdf",
+        "slug": "gastro-intestinal_elevation-des-transaminases"
+      }
+    ]
+  },
+  {
+    "name": "Uro-génital",
+    "sources": [
+      {
+        "name": "Hématurie microscopique",
+        "pdf_url": "https://www.hug.ch/sites/interhug/files/2024-10/strategie_microhematurie_doi.pdf",
+        "slug": "uro-genital_hematurie-microscopique"
+      },
+      {
+        "name": "Maladie rénale chronique",
+        "pdf_url": "https://www.hug.ch/sites/interhug/files/2024-10/strategie_maladie_renale_chronique_doi.pdf",
+        "slug": "uro-genital_maladie-renale-chronique"
+      },
+      {
+        "name": "Colique néphrétique",
+        "pdf_url": "https://www.hug.ch/sites/interhug/files/2023-09/strategie_colique_nephretique_2023_avec_lien.pdf",
+        "slug": "uro-genital_colique-nephretique"
+      },
+      {
+        "name": "Prévention secondaire des lithiases urinaires",
+        "pdf_url": "https://www.hug.ch/sites/interhug/files/2022-09/strategie_prevention_lithiase_u.pdf",
+        "slug": "uro-genital_prevention-secondaire-des-lithiases-urinaires"
+      },
+      {
+        "name": "Infection urinaire",
+        "pdf_url": "https://www.hug.ch/sites/interhug/files/2022-09/strategie_iu_2021.pdf",
+        "slug": "uro-genital_infection-urinaire"
+      },
+      {
+        "name": "Urétrite",
+        "pdf_url": "https://www.hug.ch/sites/interhug/files/2022-09/strategie-uretrite-2021_jezc-finalisee.pdf",
+        "slug": "uro-genital_uretrite"
+      }
+    ]
+  },
+  {
+    "name": "Hématologique",
+    "sources": [
+      {
+        "name": "Anémie",
+        "pdf_url": "https://www.hug.ch/sites/interhug/files/2022-10/strategie_anemie_06.10.2022.pdf",
+        "slug": "hematologique_anemie"
+      }
+    ]
+  },
+  {
+    "name": "Musculo-squelettique",
+    "sources": [
+      {
+        "name": "Lombalgie aiguë",
+        "pdf_url": "https://www.hug.ch/sites/interhug/files/2022-12/strategies_lombalgie.pdf",
+        "slug": "musculo-squelettique_lombalgie-aigue"
+      },
+      {
+        "name": "Monoarthrite aiguë",
+        "pdf_url": "https://www.hug.ch/sites/interhug/files/2024-10/strategie_monoarthrite_aigue_doi_1.pdf",
+        "slug": "musculo-squelettique_monoarthrite-aigue"
+      }
+    ]
+  },
+  {
+    "name": "Neurologique",
+    "sources": [
+      {
+        "name": "Céphalées",
+        "pdf_url": "https://www.hug.ch/sites/interhug/files/2022-10/strategie_cephalees_06.10.2022.pdf",
+        "slug": "neurologique_cephalees"
+      },
+      {
+        "name": "Paralysie faciale périphérique aux urgences",
+        "pdf_url": "https://www.hug.ch/sites/interhug/files/2023-04/paralysie_faciale_peripherique_avril_2023_1.pdf",
+        "slug": "neurologique_paralysie-faciale-peripherique-aux-urgences"
+      },
+      {
+        "name": "Vertiges",
+        "pdf_url": "https://www.hug.ch/sites/interhug/files/2024-10/strategie_vertiges_doi.pdf",
+        "slug": "neurologique_vertiges"
+      },
+      {
+        "name": "Vertiges aux urgences",
+        "pdf_url": "https://www.hug.ch/sites/interhug/files/2022-09/vertige_isole_aigu_31_08_2020_0.pdf",
+        "slug": "neurologique_vertiges-aux-urgences"
+      }
+    ]
+  },
+  {
+    "name": "Psychiatrique",
+    "sources": [
+      {
+        "name": "Dépression",
+        "pdf_url": "https://www.hug.ch/sites/interhug/files/2022-12/strategies_depression_1.pdf",
+        "slug": "psychiatrique_depression"
+      }
+    ]
+  },
+  {
+    "name": "Immuno-allergologique",
+    "sources": [
+      {
+        "name": "Rhinite allergique",
+        "pdf_url": "https://www.hug.ch/sites/interhug/files/2023-09/strategie_rhinite_allergique_2023_avec_lien.pdf",
+        "slug": "immuno-allergologique_rhinite-allergique"
+      },
+      {
+        "name": "Urticaire et angio-œdème",
+        "pdf_url": "https://www.hug.ch/sites/interhug/files/2023-09/strategie_urticaire_2023_avec_lien.pdf",
+        "slug": "immuno-allergologique_urticaire-et-angio-deme"
+      }
+    ]
+  },
+  {
+    "name": "Infectieux",
+    "sources": [
+      {
+        "name": "Fièvre au retour d'un voyage tropical",
+        "pdf_url": "https://www.hug.ch/sites/interhug/files/2022-09/strategie_fievre_voyage.pdf",
+        "slug": "infectieux_fievre-au-retour-dun-voyage-tropical"
+      },
+      {
+        "name": "Prophylaxie Post Exposition et Accident d'Exposition au Sang",
+        "pdf_url": "https://www.hug.ch/sites/interhug/files/2023-11/carte_aes_2023_v_21.11.2023_final.pdf",
+        "slug": "infectieux_prophylaxie-post-exposition-et-accident-dexposition-au-sang"
+      },
+      {
+        "name": "Recommandations post-COVID pour les médecins traitants",
+        "pdf_url": "https://www.hug.ch/sites/interhug/files/2025-03/hug-postcovid-fr-a4-final_prod_0.pdf",
+        "slug": "infectieux_recommandations-post-covid-pour-les-medecins-traitants"
+      }
+    ]
+  },
+  {
+    "name": "Métabolique",
+    "sources": [
+      {
+        "name": "Diabète de type 2",
+        "pdf_url": "https://www.hug.ch/sites/interhug/files/2023-10/strategie_diabete_type_2_2022_1.pdf",
+        "slug": "metabolique_diabete-de-type-2"
+      },
+      {
+        "name": "Diabète de type 2 - prise en charge",
+        "pdf_url": "https://www.hug.ch/sites/interhug/files/2023-10/strategie_diabete_de_type_2_prise_en_charge_2022.pdf",
+        "slug": "metabolique_diabete-de-type-2-prise-en-charge"
+      },
+      {
+        "name": "Obésité (Nouvelle)",
+        "pdf_url": "https://www.hug.ch/sites/interhug/files/2025-09/strategie_obesite_2025_1.pdf",
+        "slug": "metabolique_obesite-nouvelle"
+      },
+      {
+        "name": "Carence vitaminiques (Nouvelle)",
+        "pdf_url": "https://www.hug.ch/sites/interhug/files/2025-09/strategie_carences_vitaminiques_2025_2.pdf",
+        "slug": "metabolique_carence-vitaminiques-nouvelle"
+      }
+    ]
+  },
+  {
+    "name": "Préventif",
+    "sources": [
+      {
+        "name": "Dépistages",
+        "pdf_url": "https://www.hug.ch/sites/interhug/files/2022-09/strategie_depistages.pdf",
+        "slug": "preventif_depistages"
+      }
+    ]
+  },
+  {
+    "name": "Pharmacologique",
+    "sources": [
+      {
+        "name": "Douleur aiguë",
+        "pdf_url": "https://www.hug.ch/sites/interhug/files/2024-10/strategie_douleur_aigue_doi.pdf",
+        "slug": "pharmacologique_douleur-aigue"
+      }
+    ]
+  },
+  {
+    "name": "Dermatologique",
+    "sources": [
+      {
+        "name": "Acné-verrues-mycoses (Nouvelle)",
+        "pdf_url": "https://www.hug.ch/sites/interhug/files/2025-09/strategie_dermatologie_2025_1.pdf",
+        "slug": "dermatologique_acne-verrues-mycoses-nouvelle"
+      }
+    ]
+  },
+  {
+    "name": "Ophtalmologique",
+    "sources": [
+      {
+        "name": "Oeil rouge (Nouvelle)",
+        "pdf_url": "https://www.hug.ch/sites/interhug/files/2025-09/strategie_oeil_rouge_2025_1.pdf",
+        "slug": "ophtalmologique_oeil-rouge-nouvelle"
+      },
+      {
+        "name": "Lexique d'ophtalmologie simplifié",
+        "pdf_url": "https://www.hug.ch/sites/interhug/files/2022-09/lexique_ophtalomolgie.pdf",
+        "slug": "ophtalmologique_lexique-dophtalmologie-simplifie"
+      }
+    ]
+  },
+  {
+    "name": "Traumatologie",
+    "sources": []
+  },
+  {
+    "name": "Profil de patients",
+    "sources": [
+      {
+        "name": "Personnes âgées",
+        "pdf_url": "https://www.hug.ch/sites/interhug/files/2022-09/evaluation_geriatrique_standardisee12010df.pdf",
+        "slug": "profil-de-patients_personnes-agees"
+      },
+      {
+        "name": "Stratégie violence",
+        "pdf_url": "https://www.hug.ch/sites/interhug/files/2023-10/strategie_violences_tortures_et_guerres_2023.pdf",
+        "slug": "profil-de-patients_strategie-violence"
+      },
+      {
+        "name": "L'alcool en médecine de premier recours",
+        "pdf_url": "https://www.hug.ch/sites/interhug/files/2022-09/strategie_alcool_smpr_2021.pdf",
+        "slug": "profil-de-patients_lalcool-en-medecine-de-premier-recours"
+      },
+      {
+        "name": "Tabac",
+        "pdf_url": "https://www.hug.ch/sites/interhug/files/2024-10/strategie_tabac_doi.pdf",
+        "slug": "profil-de-patients_tabac"
+      }
+    ]
+  },
+  {
+    "name": "Communication",
+    "sources": [
+      {
+        "name": "Approches en communication durant une consultation",
+        "pdf_url": "https://www.hug.ch/sites/interhug/files/2022-09/strategie-communication_2013.pdf",
+        "slug": "communication_approches-en-communication-durant-une-consultation"
+      },
+      {
+        "name": "Communiquer avec les patients allophones",
+        "pdf_url": "https://www.hug.ch/sites/interhug/files/2022-09/aides_linguistiques_2019.pdf",
+        "slug": "communication_communiquer-avec-les-patients-allophones"
+      },
+      {
+        "name": "Télémédecine par le médecin de premier recours",
+        "pdf_url": "https://www.hug.ch/sites/interhug/files/2022-09/covicare_par_mpr_en_teleconsultation_14.4.20.pdf",
+        "slug": "communication_telemedecine-par-le-medecin-de-premier-recours"
+      }
+    ]
+  },
+  {
+    "name": "Stratégies CeMPR",
+    "sources": [
+      {
+        "name": "Troubles anxieux",
+        "pdf_url": "https://www.hug.ch/sites/interhug/files/2023-11/strategie_troubles_anxieux_2023_1.pdf",
+        "slug": "strategies-cempr_troubles-anxieux"
+      },
+      {
+        "name": "Entorse de la cheville",
+        "pdf_url": "https://www.hug.ch/sites/interhug/files/2024-02/strategie_entorse_aigue_de_cheville_revisee.pdf",
+        "slug": "strategies-cempr_entorse-de-la-cheville"
+      }
+    ]
+  }
+]
