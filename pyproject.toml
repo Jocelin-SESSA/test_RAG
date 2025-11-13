@@ -16,6 +16,8 @@ dependencies = [
 ailesson = "ailesson:main"
 # Preparing data scripts
 prepare_data = "ailesson.prepare_data:main"
+# UI script
+ailesson-ui = "ailesson.ui:launch"
 
 [build-system]
 requires = ["uv_build>=0.9.7,<0.10.0"]
