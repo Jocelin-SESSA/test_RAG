@@ -1,5 +1,7 @@
+import csv
 import json
 import numpy as np
+from pathlib import Path
 from typing import TypedDict
 from .utils.types import Speciality
 from .utils.paths import (
@@ -23,6 +25,12 @@ class LoadedSource(TypedDict):
 
 
 def load_all_data():
+    """
+    Charge la liste des sources depuis `data/list.json` et construit
+    des objets `LoadedSource` en ajoutant chemins locaux si disponibles.
+
+    Retourne une liste de `LoadedSource` contenant métadonnées et chemins.
+    """
     with open(GET_LIST_DATA_PATH, "r", encoding="utf-8") as file:
         specialities: list[Speciality] = json.load(file)
 
@@ -34,14 +42,14 @@ def load_all_data():
         for source in speciality["sources"]:
             slug = source["slug"]
 
-            # Load summary if exists
+            # Load summary if exists (optional)
             summary_path = GET_SUMMARIES_DATA_PATH / f"{slug}.txt"
             summary = None
             if summary_path.exists():
                 with open(summary_path, "r", encoding="utf-8") as file:
                     summary = file.read()
 
-            # Load embedding if exists
+            # Load embedding if exists (optional)
             embedding_path = GET_EMBEDDINGS_DATA_PATH / f"{slug}.json"
             embedding = None
             if embedding_path.exists():
@@ -49,14 +57,14 @@ def load_all_data():
                     embedding_data = json.load(file)
                     embedding = embedding_data.get("embedding")
 
-            # Construct full PDF path
+            # Construct full PDF path (local filesystem)
             pdf_path = str(GET_PDFS_DATA_PATH / f"{slug}.pdf")
 
             loaded_source: LoadedSource = {
                 "slug": slug,
                 "name": source["name"],
                 "speciality": speciality_name,
-                "pdf_url": source["pdf_url"],
+                "pdf_url": source.get("pdf_url", ""),
                 "pdf_path": pdf_path,
                 "summary": summary,
                 "embedding": embedding,
@@ -94,6 +102,49 @@ def embed_query(query: str):
     if not embedding_values:
         raise ValueError("Empty embedding values returned from the model.")
     return embedding_values
+
+
+def export_list_csv(sources: list[LoadedSource] | None = None, csv_path: str | Path = "data/list.csv"):
+    """
+    Exporte les métadonnées des sources en CSV.
+
+    Colonnes écrites : `slug,name,speciality,pdf_url,pdf_path,has_summary,has_embedding`.
+    Si `sources` est None, charge les données via `load_all_data()`.
+
+    Retourne le chemin `Path` du fichier CSV écrit.
+    """
+    if sources is None:
+        sources = load_all_data()
+
+    csv_path = Path(csv_path)
+    csv_path.parent.mkdir(parents=True, exist_ok=True)
+
+    with csv_path.open("w", encoding="utf-8", newline="") as f:
+        writer = csv.writer(f)
+        writer.writerow([
+            "slug",
+            "name",
+            "speciality",
+            "pdf_url",
+            "pdf_path",
+            "has_summary",
+            "has_embedding",
+        ])
+
+        for s in sources:
+            writer.writerow(
+                [
+                    s.get("slug", ""),
+                    s.get("name", ""),
+                    s.get("speciality", ""),
+                    s.get("pdf_url", ""),
+                    s.get("pdf_path", ""),
+                    bool(s.get("summary")),
+                    bool(s.get("embedding")),
+                ]
+            )
+
+    return csv_path
 
 
 class SearchResult(TypedDict):
