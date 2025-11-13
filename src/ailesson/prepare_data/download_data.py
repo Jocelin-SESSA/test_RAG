@@ -11,10 +11,7 @@ SOURCE_URL = "https://www.hug.ch/medecine-premier-recours/strategies-par-systeme
 BASE_URL = "https://www.hug.ch"
 
 
-GET_LIST_DATA_PATH = Path("data/list.json")
-
-
-def slugify(text: str) -> str:
+def slugify(text: str):
     return re.sub(
         r"[-\s]+",
         "-",
@@ -27,6 +24,9 @@ def slugify(text: str) -> str:
             .lower(),
         ),
     ).strip("-")
+
+
+GET_LIST_DATA_PATH = Path("data/list.json")
 
 
 def get_list():
