@@ -2,24 +2,13 @@ import requests
 from bs4 import BeautifulSoup
 from urllib.parse import urljoin
 import json
-from typing import List, TypedDict
 from pathlib import Path
 import re
 import unicodedata
+from ..types import Speciality, Source
 
 SOURCE_URL = "https://www.hug.ch/medecine-premier-recours/strategies-par-systemes"
 BASE_URL = "https://www.hug.ch"
-
-
-class Source(TypedDict):
-    name: str
-    pdf_url: str
-    slug: str
-
-
-class Speciality(TypedDict):
-    name: str
-    sources: List[Source]
 
 
 GET_LIST_DATA_PATH = Path("data/list.json")
@@ -45,12 +34,12 @@ def get_list():
     if file_path.exists():
         with file_path.open("r", encoding="utf-8") as file:
             print("Loading speciality list from cache...")
-            data: List[Speciality] = json.load(file)
+            data: list[Speciality] = json.load(file)
             return data
 
     html = requests.get(SOURCE_URL).text
     soup = BeautifulSoup(html, "html.parser")
-    specialities: List[Speciality] = []
+    specialities: list[Speciality] = []
 
     for title_block in soup.find_all(class_="paragraph--type--hug-paragraphs-title"):
         title_element = title_block.find("h2")
@@ -65,7 +54,7 @@ def get_list():
             continue
 
         next_block = parent.find_next_sibling()
-        sources: List[Source] = []
+        sources: list[Source] = []
 
         while next_block and not next_block.select_one(
             ".paragraph--type--hug-paragraphs-title"
@@ -111,7 +100,7 @@ def get_list():
 GET_PDFS_DATA_PATH = Path("data/pdfs")
 
 
-def get_pdfs(specialities: List[Speciality]):
+def get_pdfs(specialities: list[Speciality]):
     GET_PDFS_DATA_PATH.mkdir(parents=True, exist_ok=True)
 
     total_sources = sum(len(spec["sources"]) for spec in specialities)
